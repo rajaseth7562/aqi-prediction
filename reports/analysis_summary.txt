@@ -1,0 +1,34 @@
+AQI Prediction System - Analysis Summary
+========================================
+
+Dataset rows: 1000
+Dataset columns: 10
+Average AQI: 169.72
+Minimum AQI: 26.37
+Maximum AQI: 301.85
+
+Top positive correlations with AQI:
+- pm25: 0.774
+- pm10: 0.356
+- co: 0.320
+- no2: 0.239
+- so2: 0.096
+
+Project workflow:
+- Load raw AQI data
+- Clean missing and duplicate values
+- Train multiple regression models
+- Compare metrics and save the best model
+- Predict AQI for new pollutant values
+
+Best model: linear_regression
+MAE: 8.3314
+MSE: 112.2765
+RMSE: 10.5961
+R2 Score: 0.9509
+
+Generated charts:
+- correlation_heatmap.png
+- aqi_distribution.png
+- pm25_vs_aqi.png
+- pm10_vs_aqi.png
